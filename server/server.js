@@ -8,7 +8,9 @@ const listingRoutes = require('./routes/listingRoutes');
 const aiRoutes = require('./routes/aiRoutes');
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: ['https://campusswap-client.onrender.com', 'http://localhost:5173'],
+}));
 app.use(express.json());
 
 app.get('/', (req, res) => res.json({ message: 'CampusSwap API is running' }));
