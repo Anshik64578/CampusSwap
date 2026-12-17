@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 
-const API = 'https://campusswap-367h.onrender.com';
+const API = 'https://campusswap-367h.onrender.com/api';
 
 function App() {
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user') || 'null'));
